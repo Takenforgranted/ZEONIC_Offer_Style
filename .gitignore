@@ -1,0 +1,21 @@
+# Build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+*.nav
+*.snm
+*.vrb
+
+# Intermediate working files
+_tmp*
+*.png.bak
+__pycache__/
+.venv/
+
+# Generated high-resolution exports (large binaries)
+*_1200dpi_latex.png
