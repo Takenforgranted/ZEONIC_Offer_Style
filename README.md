@@ -91,6 +91,7 @@ python build.py --pdf     # 只要 PDF
 | | `\ZLinductionRange` / `\ZLprobation` | 1–5 April, U.C.0076 / Six (6) months |
 | 地址 | `\ZLreportSite` | Gate 3, Zeonic Headquarters, … |
 | | `\ZLaddressBlock` / `\ZLtelephone` / `\ZLfacsimile` / `\ZLemail` | 页脚通讯栏 |
+| | `\ZLcompanyName` / `\ZLcompanyNameShort` | ZEONIC CORPORATION / Zeonic Corporation（署名行） |
 | 文号 | `\ZLrefNo` / `\ZLdepartment` / `\ZLclassification` | ZC-0076-0412 / PERSONNEL BUREAU / CLASSIFIED |
 | 表格 | `\ZLrowReplyDeadline` … `\ZLrowBenefits` | 八行条款 |
 | 正文 | `\ZLparagraphOne` / `\ZLparagraphTwo` / `\ZLnoteText` / `\ZLtribute` / `\ZLclosing` / `\ZLsignoff` | 信件段落 |
@@ -119,6 +120,8 @@ python build.py --pdf     # 只要 PDF
 **6. 印章。** 原稿是内嵌 SVG：一段不规则红色底形 + 金色圆环 + 中心徽记。这里把 SVG 的贝塞尔路径逐段转写成 TikZ 的 `.. controls ..`，再叠上圆环与徽记位图，最后整体旋转 10°。
 
 **7. 字距。** CSS 的 `letter-spacing` 单位是 px，fontspec 的 `LetterSpace` 单位是 1/100 em，换算关系是 `100 × ls_px / fs_px`。标题 `letter-spacing:5px` 配 21 px 字号即 `LetterSpace=25`（最终微调到 25 使墨迹宽度与原稿一致）。
+
+**8. 商标标记用字符，不画圈。** 原稿的 ® 是拿 Arial 的字母 `R` 加一圈 1 px 边框拼出来的，小字号下圆圈与字母经常对不齐。现在 HTML 与 LaTeX 都直接用 U+00AE 字符（EB Garamond 自带该字形），LaTeX 侧为 `\ZLregmark`，只需调字号与抬升量。
 
 ## 已知差异
 
