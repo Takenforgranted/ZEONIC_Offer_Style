@@ -1,0 +1,110 @@
+%=======================================================================
+%  Zeonic Corporation — Letter of Appointment (U.C.0076)
+%  LaTeX reproduction of zeonic_offer_letter_UC0076.html
+%
+%  编译：xelatex main.tex   （需两遍，第二次写入稳定版面）
+%  本文件顶部为「可自定义宏」，默认值即原作内容，改这里即可替换
+%  人名 / ID / 地址 / 职位 / 领域 / 日期等。版式全部在 zeonic-letter.sty。
+%=======================================================================
+\documentclass[11pt,a4paper]{article}
+\usepackage{zeonic-letter}
+
+%-----------------------------------------------------------------------
+%  一、可自定义内容 —— 人名
+%-----------------------------------------------------------------------
+\newcommand{\ZLaddresseeName}{Mr. Edward Mass}          % 收件人姓名
+\newcommand{\ZLcitizenID}{Z3-0109-3724}                 % 公民编号
+\newcommand{\ZLsalutation}{Dear Mr. Mass,}              % 称呼
+\newcommand{\ZLsignatoryName}{Dr. Minovsky}             % 签署人姓名
+\newcommand{\ZLsignature}{Minovsky}                     % 手写签名（拉丁字母）
+\newcommand{\ZLsignatoryTitle}{Chief Technical Director}% 签署人头衔
+
+%-----------------------------------------------------------------------
+%  二、可自定义内容 —— 职位 / 领域
+%-----------------------------------------------------------------------
+\newcommand{\ZLposition}{Engineer, Mechanical Control Research \& Development (Grade III)}
+\newcommand{\ZLdivision}{Classified \textemdash\ to be disclosed upon commencement of duty}
+
+%-----------------------------------------------------------------------
+%  三、可自定义内容 —— 日期
+%-----------------------------------------------------------------------
+\newcommand{\ZLletterDate}{14 MARCH, U.C.0076}          % 信头日期
+\newcommand{\ZLreplyDeadlineDate}{20 March, U.C.0076}   % 回复截止
+\newcommand{\ZLreportDate}{1 April, U.C.0076}           % 报到日
+\newcommand{\ZLreportTime}{08:00 hours}                 % 报到时刻
+\newcommand{\ZLinductionRange}{1\textendash5 April, U.C.0076} % 入职培训区间
+\newcommand{\ZLprobation}{Six (6) months}               % 试用期
+
+%-----------------------------------------------------------------------
+%  四、可自定义内容 —— 地点 / 地址
+%-----------------------------------------------------------------------
+\newcommand{\ZLorgLine}{Principality of Zeon  · Capital Colony Munzo  · Side 3}
+\newcommand{\ZLreportSite}{Gate 3, Zeonic Headquarters, Industrial Block 7, Capital Colony Munzo, Side 3}
+\newcommand{\ZLcompanyName}{ZEONIC CORPORATION}
+\newcommand{\ZLaddressBlock}{Headquarters \& Main Works\\
+  Industrial Block 7, Capital Colony Munzo\\
+  Side 3, Principality of Zeon (Earth\textendash Moon L2)}
+\newcommand{\ZLtelephone}{+UC-03-0076-4120}
+\newcommand{\ZLfacsimile}{+UC-03-0076-4121}
+\newcommand{\ZLemail}{personnel@zeonic.pz}
+
+%-----------------------------------------------------------------------
+%  五、可自定义内容 —— 文号 / 部门 / 密级 / 标题
+%-----------------------------------------------------------------------
+\newcommand{\ZLrefNo}{ZC-0076-0412}
+\newcommand{\ZLdepartment}{PERSONNEL BUREAU}
+\newcommand{\ZLclassification}{CLASSIFIED}
+\newcommand{\ZLLetterTitle}{LETTER OF APPOINTMENT}
+
+%-----------------------------------------------------------------------
+%  六、表格各行的内容（左侧标签在 zeonic-letter.sty 中固定，
+%     如需改标签，搜索 \ZLth{...} 即可）
+%-----------------------------------------------------------------------
+\newcommand{\ZLrowReplyDeadline}{Written confirmation to the Personnel Bureau by
+  {\ZLserifBold \ZLreplyDeadlineDate}}
+\newcommand{\ZLrowReportForDuty}{{\ZLserifBold \ZLreportDate}, \ZLreportTime\ \textemdash\
+  \ZLreportSite}
+\newcommand{\ZLrowPleaseBring}{This letter; Citizen Identification Card}
+\newcommand{\ZLrowInduction}{\ZLinductionRange\ \textemdash\ Ideological \& Civic Education;
+  Confidentiality Briefing}
+\newcommand{\ZLrowMedical}{Arranged centrally by the Personnel Bureau after induction;
+  date to follow}
+\newcommand{\ZLrowProbation}{\ZLprobation}
+\newcommand{\ZLrowRemuneration}{52,400 Zeon Marks per month; quarterly bonus}
+\newcommand{\ZLrowBenefits}{Colony housing allowance; full medical cover; family relocation;
+  21 days’ annual leave}
+
+%-----------------------------------------------------------------------
+%  七、正文段落
+%-----------------------------------------------------------------------
+\newcommand{\ZLparagraphOne}{On behalf of Zeonic Corporation, it is my honour to extend
+  to you this formal offer of appointment. Your academic distinction and professional
+  record have greatly impressed the Board of Technical Examiners, and we are delighted to
+  welcome you to our Mechanical Control Research and Development programme. We trust that
+  this letter finds you in good health and good spirits.}
+
+\newcommand{\ZLparagraphTwo}{The particulars of your appointment, together with the dates
+  to which we kindly ask your attention, are set out below.}
+
+\newcommand{\ZLnoteText}{The details of your duties are confidential and will be disclosed
+  only after you have taken up your post. This letter is restricted under the Zeon State
+  Secrets Act, and disclosure to unauthorised persons is a punishable offence.}
+
+\newcommand{\ZLtribute}{Zeon Zum Deikun, the great pioneer who led humanity out into space,
+  has left us, yet his unfinished cause endures. Let us never forget that we, the
+  spacenoids of Zeon, are a new and superior kind of humanity, and that the future belongs
+  to us.}
+
+\newcommand{\ZLclosing}{We look forward to your contribution.}
+\newcommand{\ZLsignoff}{Yours faithfully,}
+
+%-----------------------------------------------------------------------
+%  八、页脚标语
+%-----------------------------------------------------------------------
+\newcommand{\ZLslogan}{SIEG ZEON!}
+\newcommand{\ZLsloganSub}{For the glory of the Principality of Zeon}
+
+\errorcontextlines=40
+\begin{document}
+\ZeonicLetter
+\end{document}

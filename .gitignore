@@ -19,3 +19,4 @@ __pycache__/
 
 # Generated high-resolution exports (large binaries)
 *_1200dpi_latex.png
+*_1200dpi_html.png
